@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- TasteQuest Premium Editorial Palette (Dark Mode) -->
+    <!-- Primary Backgrounds -->
+    <color name="warm_ivory">#18120F</color>
+    <color name="cream">#211915</color>
+
+    <!-- Secondary Backgrounds & Surfaces -->
+    <color name="sand_beige">#322620</color>
+    <color name="light_caramel">#C9A47E</color>
+    <color name="surface_paper">#221A16</color>
+    <color name="surface_card">#2B211C</color>
+
+    <!-- Primary Accents -->
+    <color name="terracotta">#D97752</color>
+    <color name="terracotta_dark">#EE9470</color>
+    <color name="burnt_orange">#E3855D</color>
+    <color name="terracotta_soft">#3B241C</color>
+
+    <!-- Dark Surfaces & Headers (dark_cocoa maps to light ink on dark bg) -->
+    <color name="dark_cocoa">#F5EBDD</color>
+    <color name="hero_dark_surface">#36261E</color>
+    <color name="price_pill_bg">#E62E221C</color>
+    <color name="espresso_brown">#4B3328</color>
+    <color name="cocoa_surface">#241A15</color>
+
+    <!-- Additional Editorial Accents -->
+    <color name="olive_green">#929D6C</color>
+    <color name="olive_green_soft">#2B3022</color>
+    <color name="mustard_gold">#E2B45C</color>
+    <color name="mustard_gold_soft">#362B19</color>
+    <color name="star_gold">#F0B74A</color>
+
+    <!-- Typography & Text -->
+    <color name="text_primary">#F5EBDD</color>
+    <color name="text_secondary">#B8A698</color>
+    <color name="text_muted">#8A796D</color>
+    <color name="text_light">#FFF9F0</color>
+    <color name="text_light_secondary">#D6C7B8</color>
+
+    <!-- Borders & Dividers -->
+    <color name="border_subtle">#3B2E27</color>
+    <color name="border_medium">#4E3D34</color>
+    <color name="border_strong">#6E5649</color>
+
+    <!-- Status & Feedback -->
+    <color name="danger">#E57363</color>
+    <color name="danger_soft">#3C211D</color>
+    <color name="success">#7BAE68</color>
+
+    <!-- Category Pill Colors -->
+    <color name="cat_makanan_bg">#3F261D</color>
+    <color name="cat_makanan_text">#F09673</color>
+    <color name="cat_minuman_bg">#283222</color>
+    <color name="cat_minuman_text">#A5B883</color>
+    <color name="cat_camilan_bg">#3A301C</color>
+    <color name="cat_camilan_text">#EAC06E</color>
+    <color name="cat_dessert_bg">#3D222D</color>
+    <color name="cat_dessert_text">#E38CA9</color>
+    <color name="cat_lainnya_bg">#332A24</color>
+    <color name="cat_lainnya_text">#CBB9AC</color>
+
+    <!-- Compatibility Aliases -->
+    <color name="brown">#D97752</color>
+    <color name="brown_dark">#F5EBDD</color>
+    <color name="orange">#E3855D</color>
+    <color name="ink">#F5EBDD</color>
+    <color name="paper">#221A16</color>
+    <color name="beige">#322620</color>
+    <color name="beige_dark">#4E3D34</color>
+    <color name="cream_soft">#29201B</color>
+    <color name="muted">#B8A698</color>
+    <color name="danger_bg">#3C211D</color>
+</resources>

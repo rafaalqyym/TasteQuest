@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "238910777097",
+    "project_id": "tastequest-fad46",
+    "storage_bucket": "tastequest-fad46.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:238910777097:android:d69854f2bb7999848555d8",
+        "android_client_info": {
+          "package_name": "com.example.tastequest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9SP_8e3FW_IkgzMWa4PO3SB7ntuSJuX4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

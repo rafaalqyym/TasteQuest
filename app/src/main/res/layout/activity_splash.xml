@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/splashRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash_full">
+
+    <!-- Decorative corner accent (top-right) -->
+    <View
+        android:id="@+id/splashCornerAccent"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="-40dp"
+        android:layout_marginEnd="-40dp"
+        android:background="@drawable/bg_stat_ring"
+        android:alpha="0.08" />
+
+    <!-- Decorative corner accent (bottom-left) -->
+    <View
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_gravity="bottom|start"
+        android:layout_marginStart="-30dp"
+        android:layout_marginBottom="-30dp"
+        android:background="@drawable/bg_stat_ring"
+        android:alpha="0.06" />
+
+    <!-- Centered Brand Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingStart="40dp"
+        android:paddingEnd="40dp">
+
+        <!-- Animated Emblem with Glow Ring -->
+        <FrameLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center">
+
+            <!-- Outer glow ring -->
+            <View
+                android:id="@+id/splashGlowRing"
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_stat_ring"
+                android:alpha="0.2" />
+
+            <!-- Brand emblem card -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/splashLogoCard"
+                android:layout_width="104dp"
+                android:layout_height="104dp"
+                android:layout_gravity="center"
+                app:cardBackgroundColor="#4B3328"
+                app:cardCornerRadius="52dp"
+                app:cardElevation="8dp"
+                app:strokeColor="#55B85C38"
+                app:strokeWidth="2dp">
+
+                <ImageView
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/app_name"
+                    android:src="@drawable/ic_journal_emblem" />
+            </com.google.android.material.card.MaterialCardView>
+        </FrameLayout>
+
+        <!-- Brand Name -->
+        <TextView
+            android:id="@+id/splashTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:fontFamily="serif"
+            android:letterSpacing="0.04"
+            android:text="@string/app_name"
+            android:textColor="#FFF9F0"
+            android:textSize="42sp"
+            android:textStyle="bold" />
+
+        <!-- Tagline -->
+        <TextView
+            android:id="@+id/splashTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:letterSpacing="0.12"
+            android:text="@string/auth_brand_tagline"
+            android:textColor="@color/terracotta"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <!-- Decorative separator line -->
+        <View
+            android:id="@+id/splashDivider"
+            android:layout_width="60dp"
+            android:layout_height="2dp"
+            android:layout_marginTop="20dp"
+            android:background="@color/terracotta" />
+
+        <!-- Subtitle -->
+        <TextView
+            android:id="@+id/splashSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:text="@string/splash_subtitle"
+            android:textColor="@color/text_light_secondary"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- Bottom decorative branding -->
+    <LinearLayout
+        android:id="@+id/splashBottomBrand"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center"
+        android:layout_marginBottom="48dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <View
+            android:layout_width="24dp"
+            android:layout_height="1dp"
+            android:background="#44D2B18C" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:letterSpacing="0.15"
+            android:text="@string/app_sub_tagline"
+            android:textColor="#66D2B18C"
+            android:textSize="9sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.TasteQuest" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/terracotta</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/terracotta_soft</item>
+        <item name="colorOnPrimaryContainer">@color/dark_cocoa</item>
+
+        <item name="colorSecondary">@color/burnt_orange</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/sand_beige</item>
+        <item name="colorOnSecondaryContainer">@color/dark_cocoa</item>
+
+        <item name="colorTertiary">@color/olive_green</item>
+        <item name="colorOnTertiary">@color/white</item>
+        <item name="colorTertiaryContainer">@color/olive_green_soft</item>
+        <item name="colorOnTertiaryContainer">@color/dark_cocoa</item>
+
+        <item name="colorSurface">@color/warm_ivory</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/sand_beige</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+
+        <item name="colorOutline">@color/border_medium</item>
+        <item name="colorOutlineVariant">@color/border_subtle</item>
+
+        <item name="android:colorAccent">@color/terracotta</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/warm_ivory</item>
+        <item name="android:navigationBarColor">@color/warm_ivory</item>
+        <item name="android:windowBackground">@color/warm_ivory</item>
+
+        <item name="android:windowActivityTransitions">true</item>
+        <item name="android:windowContentTransitions">true</item>
+        <item name="android:windowSharedElementsUseOverlay">true</item>
+    </style>
+</resources>

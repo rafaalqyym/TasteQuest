@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TasteQuest</string>
+    <string name="app_tagline">Temukan dan simpan setiap cita rasa favoritmu.</string>
+    <string name="app_sub_tagline">Eksplorasi &amp; Penilaian Kuliner</string>
+    <string name="splash_subtitle">Simpan, beri rating, dan jelajahi rasa favoritmu.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_history">Koleksi</string>
+    <string name="nav_stats">Statistik</string>
+    <string name="nav_profile">Profil</string>
+    <string name="add_note">+ Tambah</string>
+    <string name="back">Kembali</string>
+
+    <!-- Common States -->
+    <string name="state_loading_data">Memuat catatan kulinermu…</string>
+    <string name="state_loading_auth">Memverifikasi akun…</string>
+    <string name="state_loading_photo">Memproses foto…</string>
+    <string name="state_loading_location">Mendeteksi lokasi saat ini…</string>
+    <string name="state_saving_note">Menyimpan catatan kuliner…</string>
+    <string name="state_error_title">Terjadi kendala</string>
+    <string name="state_error_load">Gagal memuat data kuliner. Coba muat ulang.</string>
+    <string name="retry_action">Coba Lagi</string>
+
+    <!-- Auth -->
+    <string name="auth_welcome_login">Selamat datang di TasteQuest</string>
+    <string name="auth_welcome_register">Mulai eksplorasi kulinermu</string>
+    <string name="auth_brand_tagline">TASTE &amp; FOOD EXPLORER</string>
+    <string name="full_name_hint">Nama lengkap</string>
+    <string name="email_hint">Alamat email</string>
+    <string name="password_hint">Kata sandi akun</string>
+    <string name="sign_in">Masuk</string>
+    <string name="create_account">Daftar Akun</string>
+    <string name="switch_to_sign_up">Belum punya akun? Daftar di sini</string>
+    <string name="switch_to_sign_in">Sudah punya akun? Masuk</string>
+    <string name="auth_email_registered">Email sudah terdaftar</string>
+    <string name="auth_invalid_credentials">Email atau kata sandi salah. Periksa kembali datamu.</string>
+    <string name="auth_network_error">Autentikasi gagal. Periksa koneksi internet dan pengaturan Firebase, lalu coba lagi.</string>
+    <string name="val_name_required">Nama lengkap wajib diisi</string>
+    <string name="val_email_invalid">Masukkan alamat email yang valid</string>
+    <string name="val_password_short">Kata sandi minimal 6 karakter</string>
+
+    <!-- Home -->
+    <string name="home_issue_tag">EXPLORE &amp; RATE</string>
+    <string name="home_greeting_format">Halo, %1$s</string>
+    <string name="home_subtitle">Jelajahi rasa favoritmu hari ini</string>
+    <string name="home_featured_tag">★ REKOMENDASI</string>
+    <string name="home_featured_label">KULINER TERFAVORIT</string>
+    <string name="total_notes_label">Total Kuliner</string>
+    <string name="avg_rating_label">Rating Rerata</string>
+    <string name="home_stat_notes_desc">Makanan &amp; minuman</string>
+    <string name="home_stat_rating_desc">Skala 1.0 &#8211; 5.0 bintang</string>
+    <string name="recent_notes_title">Terakhir Dicoba</string>
+    <string name="recent_notes_subtitle">Daftar kuliner yang baru kamu nikmati</string>
+    <string name="see_all_notes">Lihat Semua →</string>
+    <string name="empty_home_title">Belum Ada Catatan Makanan</string>
+    <string name="empty_home_subtitle">Belum ada makanan atau minuman yang dicatat. Mulai tambah kuliner pertamamu.</string>
+    <string name="add_first_note">+ Tambah Makanan Pertama</string>
+
+    <!-- History / Collection -->
+    <string name="history_title">Koleksi Kuliner</string>
+    <string name="history_subtitle">Cari dan temukan kembali makanan yang pernah kamu coba.</string>
+    <string name="history_count_label">%1$d Kuliner</string>
+    <string name="search_hint">Cari makanan, tempat, atau lokasi…</string>
+    <string name="sort_latest">Terbaru</string>
+    <string name="sort_highest">Rating Terbaik</string>
+    <string name="empty_search_title">Kuliner tidak ditemukan</string>
+    <string name="empty_search_subtitle">Coba kata kunci lain atau pilih kategori yang berbeda.</string>
+
+    <!-- Food Editor -->
+    <string name="new_note_title">Tambah Kuliner Baru</string>
+    <string name="edit_note_title">Edit Catatan Makanan</string>
+    <string name="editor_section_photo">FOTO KULINER</string>
+    <string name="editor_section_info">INFORMASI KULINER</string>
+    <string name="editor_section_review">ULASAN &amp; RATING</string>
+    <string name="food_photo">Foto makanan</string>
+    <string name="food_name_hint">Nama makanan atau minuman</string>
+    <string name="category_label">Kategori Kuliner</string>
+    <string name="rating_label">Penilaian Rasa</string>
+    <string name="editor_rating_format">%1$d/5 • %2$s</string>
+    <string name="editor_completion_percent_format">%1$d%%</string>
+    <string name="price_hint">Harga (Rp)</string>
+    <string name="place_hint">Nama tempat, resto, atau warung</string>
+    <string name="detect_location">Deteksi Lokasi GPS</string>
+    <string name="date_tried_label">Tanggal Dicoba</string>
+    <string name="notes_hint">Tuliskan ulasan rasa, porsi, suasana, atau rekomendasi…</string>
+    <string name="photo_not_selected">Pilih foto makanan dari galeri atau potret langsung</string>
+    <string name="photo_selected">Foto makanan tersimpan</string>
+    <string name="photo_tap_hint">Ketuk untuk pilih atau potret foto</string>
+    <string name="photo_picker_title">Tambahkan Foto Kuliner</string>
+    <string name="editor_completion_label">Kelengkapan catatan</string>
+    <string name="choose_gallery">Pilih Galeri</string>
+    <string name="take_photo">Buka Kamera</string>
+    <string name="remove_photo">Hapus Foto</string>
+    <string name="save_note">Simpan Kuliner</string>
+    <string name="cancel">Batal</string>
+    <string name="photo_load_failed">Foto tidak dapat dimuat</string>
+    <string name="photo_camera_failed">Foto kamera gagal disimpan</string>
+    <string name="camera_unavailable">Aplikasi kamera tidak tersedia di perangkat ini</string>
+    <string name="camera_permission_denied">Izin kamera ditolak. Kamu masih bisa memilih foto dari galeri atau menyimpan tanpa foto.</string>
+    <string name="location_permission_denied">Izin lokasi ditolak. Kamu tetap bisa mengetik lokasi secara manual.</string>
+    <string name="location_unavailable">Lokasi GPS belum tersedia. Pastikan GPS aktif atau isi manual.</string>
+    <string name="location_detected">Lokasi berhasil dideteksi</string>
+
+    <!-- Validation & Rating Descriptions -->
+    <string name="val_food_name_required">Nama makanan/minuman wajib diisi</string>
+    <string name="val_price_invalid">Masukkan nominal harga yang valid</string>
+    <string name="val_rating_invalid">Rating harus antara 1 sampai 5 bintang</string>
+    <string name="rating_desc_1">Kurang cocok</string>
+    <string name="rating_desc_2">Biasa saja</string>
+    <string name="rating_desc_3">Cukup enak</string>
+    <string name="rating_desc_4">Enak!</string>
+    <string name="rating_desc_5">Favorit banget!</string>
+    <string name="star_1_desc">1 bintang</string>
+    <string name="star_2_desc">2 bintang</string>
+    <string name="star_3_desc">3 bintang</string>
+    <string name="star_4_desc">4 bintang</string>
+    <string name="star_5_desc">5 bintang</string>
+
+    <!-- Food Detail -->
+    <string name="detail_title">Detail Makanan</string>
+    <string name="detail_hint_action">Detail →</string>
+    <string name="detail_date">Tanggal Dicoba</string>
+    <string name="detail_place">Lokasi / Tempat</string>
+    <string name="detail_open_map_hint">Ketuk untuk buka di Peta</string>
+    <string name="detail_map_unavailable">Aplikasi peta tidak ditemukan di perangkat ini</string>
+    <string name="detail_price">Harga Makanan</string>
+    <string name="detail_notes">Ulasan &amp; Catatan Rasa</string>
+    <string name="detail_rating_format">%1$.1f / 5.0</string>
+    <string name="no_notes_yet">Belum ada ulasan khusus untuk makanan ini.</string>
+    <string name="no_place_recorded">Lokasi tidak dicatat</string>
+    <string name="no_price_recorded">Harga tidak dicatat</string>
+    <string name="edit_action">Edit</string>
+    <string name="delete_action">Hapus</string>
+    <string name="delete_failed">Catatan gagal dihapus. Coba lagi.</string>
+    <string name="delete_confirm_title">Hapus catatan makanan?</string>
+    <string name="delete_confirm_message">\"%1$s\" akan dihapus dari koleksi kulinermu.</string>
+
+    <!-- Stats -->
+    <string name="stats_title">Ringkasan Kuliner</string>
+    <string name="stats_subtitle">Statistik dan analisis eksplorasi kulinermu.</string>
+    <string name="stats_tried_count">Total Dicoba</string>
+    <string name="stats_favorite_category">Kategori Favorit</string>
+    <string name="stats_total_spent">Total Pengeluaran</string>
+    <string name="stats_category_breakdown">Sebaran Kategori</string>
+    <string name="stats_category_summary_format">%1$d catatan • ★ %2$.1f</string>
+    <string name="stats_none_yet">Belum ada</string>
+    <string name="stats_zero_rupiah">Rp 0</string>
+    <string name="stats_top_rated">Rating Tertinggi</string>
+    <string name="stats_count_subtitle">Kuliner tersimpan</string>
+    <string name="stats_rating_subtitle">Skala 1.0 &#8211; 5.0 bintang</string>
+    <string name="stats_empty">Tambahkan makanan untuk melihat statistik eksplorasi kulinermu.</string>
+
+    <!-- Profile & Bonus Preferences -->
+    <string name="profile_title">Profil Saya</string>
+    <string name="profile_subtitle">Kelola akun dan preferensi TasteQuest Anda.</string>
+    <string name="profile_badge_explorer">Taste Explorer</string>
+    <string name="profile_about_title">Tentang TasteQuest</string>
+    <string name="profile_about_desc">TasteQuest adalah aplikasi pencatat &amp; penilai eksplorasi kuliner pribadi untuk menyimpan setiap rasa makanan favorit Anda.</string>
+    <string name="profile_version_label">TasteQuest v1.0</string>
+    <string name="profile_settings_header">PENGATURAN &amp; PREFERENSI</string>
+    <string name="profile_dark_mode_title">Mode Gelap (Dark Mode)</string>
+    <string name="profile_dark_mode_desc">Tema gelap hangat yang nyaman di malam hari</string>
+    <string name="profile_reminder_title">Pengingat Kuliner Harian</string>
+    <string name="profile_reminder_desc">Kirim notifikasi pukul 19.00 untuk mencatat makanan hari ini</string>
+    <string name="profile_test_notification">Kirim Tes Notifikasi</string>
+    <string name="notification_permission_denied">Izin notifikasi ditolak. Pengingat tidak dapat ditampilkan.</string>
+    <string name="reminder_enabled_toast">Pengingat kuliner harian aktif (19.00 WIB)</string>
+    <string name="reminder_disabled_toast">Pengingat kuliner harian dinonaktifkan</string>
+    <string name="notification_channel_name">Pengingat Kuliner TasteQuest</string>
+    <string name="notification_channel_desc">Notifikasi pengingat harian untuk mencatat eksplorasi kuliner</string>
+    <string name="notification_reminder_title">Ada makanan enak hari ini?</string>
+    <string name="notification_reminder_body">Yuk catat rasa, harga, dan tempat makan favoritmu di TasteQuest sebelum lupa!</string>
+    <string name="edit_name">Ubah Nama Profil</string>
+    <string name="edit_name_title">Ubah nama profil</string>
+    <string name="profile_name_empty">Nama tidak boleh kosong</string>
+    <string name="save">Simpan</string>
+    <string name="sign_out">Keluar Akun</string>
+    <string name="sign_out_confirm_title">Keluar dari akun?</string>
+    <string name="sign_out_confirm_message">Sesi login Anda akan diakhiri. Anda dapat masuk kembali kapan saja.</string>
+</resources>
